@@ -53,9 +53,7 @@ int socketTimeout() default 1000;
 
  
 3、引入依赖
-<dependency>
-<groupId>com.wf.gts</groupId>
-<artifactId>gts-dubbo</artifactId>
-<version>0.0.1-SNAPSHOT</version>
-</dependency>
+
+gts-dubbo
+
 
